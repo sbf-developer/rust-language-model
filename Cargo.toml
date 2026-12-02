@@ -2,3 +2,10 @@
 name = "rust-test"
 version = "0.1.0"
 edition = "2021"
+
+[dependencies]
+rand = "0.8"
+
+[[bin]]
+name = "rust-test"
+path = "src/game.rs"
