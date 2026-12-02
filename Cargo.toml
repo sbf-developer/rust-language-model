@@ -2,6 +2,10 @@
 name = "rust-test"
 version = "0.1.0"
 edition = "2021"
+default-run = "rust-test"
+
+[lib]
+path = "lib.rs"
 
 [dependencies]
 rand = "0.8"
@@ -9,3 +13,7 @@ rand = "0.8"
 [[bin]]
 name = "rust-test"
 path = "src/game.rs"
+
+[[bin]]
+name = "llm"
+path = "llm.rs"
